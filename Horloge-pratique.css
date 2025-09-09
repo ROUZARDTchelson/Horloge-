@@ -1,0 +1,37 @@
+
+body{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  background-color: white;
+}
+.clock {
+  position: relative;
+  width: 600px;
+  height: 600px;
+  background: url("Horloge-removebg-preview (1).png") no-repeat center/cover;
+  border-radius: 50%;
+  border:6px solid red;
+  margin-top: 16px;
+}
+
+.hand {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: 50% 100%;   
+  z-index: 2;
+}
+
+#hour   { width: 8px;  height: 120px; background: #000; border-radius: 8px; }
+#minute { width: 5px;  height: 170px; background: #000; border-radius: 5px; }
+#second { width: 2px;  height: 200px; background: red;  border-radius: 2px; }
+
+.center-dot{
+  position:absolute; top:50%; left:50%;
+  width:14px; height:14px; border-radius:50%;
+  background:#000; transform:translate(-50%,-50%);
+  z-index:3;
+}
